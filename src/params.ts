@@ -9,7 +9,6 @@ export type Metadata = Record<string, unknown>;
 export type CustomerRef = string | { id: string };
 
 export interface ChargeFields {
-  /** Amount in the currency's major unit (RWF). Minimum 10. */
   amount: number;
   currency?: Open<Currency>;
   reason?: string;
